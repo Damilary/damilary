@@ -1,6 +1,6 @@
 <div align="center">
 
-![Abdulrahman Damilare Jimoh - Operations, Systems & AI Workflows](https://raw.githubusercontent.com/Damilary/damilary/main/assets/profile-banner.jpg)
+![Abdulrahman Damilare Jimoh - Operations, Systems & AI Workflows](https://raw.githubusercontent.com/Damilary/damilary/0dede238f4ed807e8dafeda3d24e9159c965bed1/assets/profile-banner.jpg)
 
 # Abdulrahman Damilare Jimoh
 
@@ -9,7 +9,7 @@
 Practical software, commerce systems, AI creative pipelines, and operational tooling built from real business bottlenecks in Lagos and across multi-country teams.
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Damilary-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/damilary)
-[![GitHub followers](https://img.shields.io/github/followers/Damilary?style=flat-square&label=Followers)](https://github.com/Damilary?tab=followers)
+[![Veloce Creative](https://img.shields.io/badge/Org-Veloce_Creative-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/veloce-creative)
 [![Profile views](https://komarev.com/ghpvc/?username=Damilary&style=flat-square&color=1f6feb)](https://github.com/Damilary)
 
 </div>
