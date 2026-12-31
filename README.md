@@ -23,6 +23,10 @@ Practical software, commerce systems, AI creative pipelines, and operational too
 | **[api-guardian](https://github.com/Damilary/api-guardian)** | Local-first CLI and library for API policy enforcement, secret redaction, quota checks, and cost-governance preflight logging. | TypeScript, Node.js |
 | **[link-ingestor](https://github.com/Damilary/link-ingestor)** | Service and XSS-safe dashboard with URL deduplication, optional API-key auth, CSV export, and Docker packaging built to replace manual multi-account campaign link tracking. | Python, FastAPI, Docker (`13/13` pytest) |
 | **[hospitality-content-os](https://github.com/Damilary/hospitality-content-os)** | Reusable 25-guide content operating system with SOPs, templates, AI prompts, and a weekly pack generator for hospitality and nightlife venues. | Markdown, Automation Templates (Apache-2.0) |
+| **[creative-forge](https://github.com/Damilary/creative-forge)** | Multi-market content operations protocol (CFP v1.1) with a 3-gate daily quality floor, weekly content buckets, and AI strategist specs. | Python (`25` tests, 3-job CI green, Apache-2.0) |
+| **[mcp-standby-proxy](https://github.com/Damilary/mcp-standby-proxy)** | Zero-dependency Python stdio standby and idle-sleep proxy that keeps MCP connections open while reaping idle child server trees. | Python stdlib (`27` tests, 3-job CI green, MIT) |
+| **[document-intelligence-os](https://github.com/Damilary/document-intelligence-os)** | Deterministic, local-first document intake, SHA-256 revision locking, contradiction detection, and classified answer-register engine. | Python stdlib (`16` tests, 3-job CI green, Apache-2.0) |
+| **[personal-voice-skill-kit](https://github.com/Damilary/personal-voice-skill-kit)** | Zero-dependency framework, blank templates, and deterministic anti-AI draft linter for building personal voice agent skills. | Python stdlib (`12` tests, 3-job CI green, MIT) |
 
 ## Also Building (In Active Private Development)
 
