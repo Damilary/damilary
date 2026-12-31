@@ -1,6 +1,6 @@
 <div align="center">
 
-![Abdulrahman Damilare Jimoh - Operations, Systems & AI Workflows](https://raw.githubusercontent.com/Damilary/damilary/4754a6df15136308a31493b553a05bc5f2f435e9/assets/profile-banner.jpg)
+![Abdulrahman Damilare Jimoh - Operations, Systems & AI Workflows](./assets/profile-banner.jpg)
 
 
 ### Founder at Veloce Creative | Product, Systems & Agentic Workflow Builder
